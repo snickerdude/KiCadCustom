@@ -12,7 +12,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 22.606 9.652 0)
+			(at 12.7 9.652 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22,7 +22,7 @@
 			)
 		)
 		(property "Value" "PCM1780DBQR"
-			(at 22.606 7.112 0)
+			(at 12.954 6.604 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -243,7 +243,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin no_connect line
 				(at 43.18 -17.78 180)
 				(length 3.81)
 				(name "NC"
@@ -261,7 +261,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin no_connect line
 				(at 43.18 -15.24 180)
 				(length 3.81)
 				(name "NC"
@@ -280,7 +280,7 @@
 				)
 			)
 			(pin power_in line
-				(at 43.18 -12.7 180)
+				(at 24.13 8.89 270)
 				(length 3.81)
 				(name "VCC"
 					(effects
@@ -298,7 +298,7 @@
 				)
 			)
 			(pin power_in line
-				(at 43.18 -10.16 180)
+				(at 24.13 -26.67 90)
 				(length 3.81)
 				(name "AGND"
 					(effects
@@ -393,7 +393,7 @@
 				(start 7.62 5.08)
 				(end 39.37 -22.86)
 				(stroke
-					(width 0)
+					(width 0.254)
 					(type solid)
 				)
 				(fill
